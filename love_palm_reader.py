@@ -21,16 +21,13 @@ if image:
 
     st.markdown("### ✨ Prediction Ready ✨")
     st.markdown("""
-    **Tum is college ki sabse pyaari aur khoobsurat ladki ho.**  
-    Aur jo ladka tumhare saamne khada hai...  
-    **Uska dil chahta hai tumhare saath ek chhoti si walk par jaana 💌**
+    **You are the most beautiful and cutest girl in this college.**  
+    And the boy standing in front of you...  
+    **He wishes to go on a lovely walk with you today.**  
     """)
-
-    if st.button("💡 Aaj ka Bonus Tip"):
-        st.markdown("""
-        **Mera suggestion?**  
-        **Jaana chahiye... ab toh fate ne bhi haan keh diya 😉💕**
-        """)
+    
+    st.markdown("---")
+    st.markdown("**Mera suggestion?** Jaana chahiye... ab toh fate ne bhi haan keh diya 😉💕")
 
 st.markdown("---")
 st.caption("Made for fun. Palm Scanner v1.0 🔮")
